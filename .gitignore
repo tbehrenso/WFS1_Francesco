@@ -1,0 +1,17 @@
+.Rhistory
+.Rproj.user/
+Results
+data
+GSE253560_RAW
+
+*.pptx
+*.png
+*.csv
+*.RData
+*.xlsx
+*.docx
+*.pdf
+*.tar
+*.bedpe
+
+C2C12.EnhancerPredictionsFull.txt
