@@ -3,6 +3,9 @@
 Results
 data
 GSE253560_RAW
+SAINTexpress
+WFS1_Pulldown_GO_Plots
+Wolframin_Niccolo_Alt
 
 *.pptx
 *.png
@@ -13,5 +16,9 @@ GSE253560_RAW
 *.pdf
 *.tar
 *.bedpe
+*.gz
+*.xml
+*.xls
+*.sf3
 
 C2C12.EnhancerPredictionsFull.txt
